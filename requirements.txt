@@ -6,7 +6,7 @@
 supabase==2.33.0
 numpy==2.2.6
 python-dotenv==1.2.4
-anthropic==2.8.0   # for server-side Claude API calls (USSD triage, etc.)
+anthropic==2.11.0   # for server-side Claude API calls (USSD triage, etc.)
 
 # Optional — for production LoRA weight aggregation:
 # torch>=2.2.0
