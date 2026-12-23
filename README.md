@@ -1,3 +1,6 @@
+> **Field survey** — an exploration, not a shipping product.
+> The instruments that came out of this practice: [`keelway-verify`](https://github.com/creova-gif/keelway/tree/main/pkgs/keelway-evidence) · [`attestline`](https://github.com/creova-gif/attestline)
+
 # Daktari Agent (`daktari-agent`)
 
 **Zero-dependency Model Context Protocol (MCP) clinical-triage runner, deterministic WHO IMCI/IMPAC danger-sign ruleset, and 2G USSD/SMS decision-support prototype.**
