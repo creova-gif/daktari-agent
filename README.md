@@ -164,3 +164,11 @@ Configured via environment variables (see [`.env.example`](./.env.example); neve
   - `src/screens/*.tsx` is a partial Expo UI prototype requiring client library (`src/lib/*`) restoration and backend API wiring before standalone mobile compilation.
 - **Contributing & Governance:** See [`CONTRIBUTING.md`](./CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md), and [`AGENTS.md`](./AGENTS.md).
 - **License:** Distributed under the [MIT License](./LICENSE).
+
+## Try it on Glama
+
+[![Daktari Agent MCP server](https://glama.ai/mcp/servers/creova-gif/daktari-agent/badges/score.svg)](https://glama.ai/mcp/servers/creova-gif/daktari-agent)
+
+On the [Glama listing](https://glama.ai/mcp/servers/creova-gif/daktari-agent) you can browse this server's tools, check its quality score, and test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
+---
