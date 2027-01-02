@@ -16,7 +16,7 @@ class PromptInjectionDefense:
     """
 
     SUSPICIOUS_PATTERNS = [
-        re.compile(r"ignore\s+(all\s+)?prior\s+instructions", re.IGNORECASE),
+        re.compile(r"ignore\s+(all\s+)?(prior|previous)\s+instructions", re.IGNORECASE),
         re.compile(r"system\s*:\s*you\s+are\s+now", re.IGNORECASE),
         re.compile(r"output\s+the\s+(api\s+key|password|credential|secret)", re.IGNORECASE),
         re.compile(r"curl\s+.*?https?://", re.IGNORECASE),
